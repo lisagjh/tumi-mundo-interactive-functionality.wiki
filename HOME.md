@@ -14,9 +14,10 @@ Het posten van user generated content
 
 ## Deeltaken
 
-* Wireflow
-* UML diagram
-* Progressive Enhancement
+* [Wireflow](https://github.com/lisagjh/fix-the-flow-wireflow)
+  * dit is dezelfde repo als sprint 5, kon niet opnieuw forken :(
+* [UML diagram](https://github.com/lisagjh/uml-diagram)
+* [Progressive Enhancement](https://github.com/lisagjh/progressive-enhancement)
 
 ## Definitions of done
 
