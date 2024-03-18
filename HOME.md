@@ -2,7 +2,11 @@ Welcome to the tumi-mundo-interactive-functionality wiki!
 
 Het doel van deze opdracht is te leren hoe je een interactieve website kan ontwerpen en maken die voor iedereen toegankelijk is.
 
-[Het projectboard is hier te bekijken.](https://github.com/users/lisagjh/projects/7/views/1)
+[Mijn projectboard is hier te bekijken.](https://github.com/users/lisagjh/projects/7/views/1)
+
+[FDND Agency projectboard
+](https://github.com/orgs/fdnd-agency/projects/31/views/1?layout=board)
+
 
 # The web is for everyone
 
