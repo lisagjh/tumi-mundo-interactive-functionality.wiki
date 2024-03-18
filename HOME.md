@@ -12,6 +12,11 @@ Tim Berners-Lee, de uitvinder van het internet zei: "The power of the Web is in 
 
 Het posten van user generated content
 
+## Deeltaken
+
+* Wireflow
+* UML diagram
+* Progressive Enhancement
 
 ## Definitions of done
 
