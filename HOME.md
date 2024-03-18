@@ -2,6 +2,7 @@ Welcome to the tumi-mundo-interactive-functionality wiki!
 
 Het doel van deze opdracht is te leren hoe je een interactieve website kan ontwerpen en maken die voor iedereen toegankelijk is.
 
+[Het projectboard is hier te bekijken.](https://github.com/users/lisagjh/projects/7/views/1)
 
 # The web is for everyone
 
@@ -9,11 +10,8 @@ Tim Berners-Lee, de uitvinder van het internet zei: "The power of the Web is in 
 
 #### Focus
 
-Het posten van user generated content.
+Het posten van user generated content
 
-## Projectboard
-
-https://github.com/users/lisagjh/projects/7/views/1
 
 ## Definitions of done
 
