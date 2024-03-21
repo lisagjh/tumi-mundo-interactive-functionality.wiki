@@ -20,12 +20,13 @@ app.get("/playlist/:slug", function (request, response) {
 
 nu nog zien te ontdekken waarom het de content niet laat zien op die pagina..
 
-## 21 maart - side quest: penguin animation
+## 21 maart - side quest: penguin animation / empty state
 
-vandaag nog geprobeerd om die route en de detail page te fixen maar het werkt niet echt mee. dus. wat anders gaan doen:
+eerst nog geprobeerd om die route en de detail page te fixen maar het werkt niet echt mee. dus. wat anders gaan doen:
 
 ![ezgif com-video-to-gif-converter](https://github.com/lisagjh/tumi-mundo-interactive-functionality/assets/131701505/fbb09556-3753-4c52-9421-97d05f562186)
 
+het begin van de empty state voor de fav playlist section.
 
 very important business here!!
 
