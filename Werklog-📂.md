@@ -28,3 +28,11 @@ vandaag nog geprobeerd om die route en de detail page te fixen maar het werkt ni
 
 
 very important business here!!
+
+
+### animatie verbeterd 
+
+een extra frame toegevoegd waardoor die een ietsje smoother is
+
+![ezgif com-video-to-gif-converter (1)](https://github.com/lisagjh/tumi-mundo-interactive-functionality/assets/131701505/aa558b79-7dac-457a-89c7-267d4f60528a)
+
