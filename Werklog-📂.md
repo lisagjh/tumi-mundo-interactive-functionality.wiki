@@ -37,3 +37,20 @@ een extra frame toegevoegd waardoor die een ietsje smoother is
 
 ![ezgif com-video-to-gif-converter (1)](https://github.com/lisagjh/tumi-mundo-interactive-functionality/assets/131701505/aa558b79-7dac-457a-89c7-267d4f60528a)
 
+
+## 25 maart - /playlist/:slug
+
+finally. 
+
+![Scherm­afbeelding 2024-03-26 om 17 34 33](https://github.com/lisagjh/tumi-mundo-interactive-functionality/assets/131701505/b5a79b60-d4f3-43b2-a7a4-d91e1ed322c2)
+
+eindelijk rendert het alleen de ene playlist. mede mogelijk gemaakt door joost en suus :D 
+nu nog uitvinden hoe je alleen de stories die in die playlist zitten laat zien..... 🤔
+
+## 26 maart - WIP
+
+begonnen met het stylen van de playlist detail page! 
+
+![Scherm­afbeelding 2024-03-26 om 18 13 09](https://github.com/lisagjh/tumi-mundo-interactive-functionality/assets/131701505/a390afe7-ae4c-4e68-8149-ccb2c9411e78)
+
+Ik heb eerst het idee in figma uitgewerkt. Nu bouwen! lets go :) 
