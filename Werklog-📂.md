@@ -54,3 +54,38 @@ begonnen met het stylen van de playlist detail page!
 ![Scherm­afbeelding 2024-03-26 om 18 13 09](https://github.com/lisagjh/tumi-mundo-interactive-functionality/assets/131701505/a390afe7-ae4c-4e68-8149-ccb2c9411e78)
 
 Ik heb eerst het idee in figma uitgewerkt. Nu bouwen! lets go :) 
+
+
+## 3 april - eindsprintje!
+
+Vandaag veel gedaan. Eindelijk de POST route kunnen fixen! jeej. 
+
+```js
+// POST route for liking a playlist
+app.post("/playlist/:slug/like", function (request, response) {
+  // Extract the playlist ID from the request parameters
+  const playlistSlug = request.params.slug;
+
+  // Check if the playlist ID exists
+  const playlist = playlistsData.data.find(
+    (playlist) => playlist.slug === playlistSlug
+  );
+
+  // If the playlist is found, add it to the favs array
+  if (playlist) {
+    // Check if the playlist is already in the favs array
+    if (!favs.some(item => item.slug === playlist.slug)) {
+      // Add the playlist to the favs array
+      favs.push(playlist);
+      console.log("Playlist added to favs:", playlist);
+    } else {
+      console.log("Playlist is already in favs:", playlist);
+    }
+  } else {
+    console.log("Playlist not found with slug:", playlistSlug);
+  }
+
+  // Redirect back to the home page after liking the playlist
+  response.redirect(303, '/')
+});
+```
