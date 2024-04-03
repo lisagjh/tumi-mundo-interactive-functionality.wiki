@@ -108,6 +108,8 @@ in de html word deze form gebruikt:
 
 ### section met favoriete playlists
 
+met een aantal if else loopjes zie je op verschillende momenten (ligt aan hoeveel playlists er geliked zijn) verschillende dinge. Zoals de empty state bij 0 ([penguin](https://github.com/lisagjh/tumi-mundo-interactive-functionality/wiki/3.-Bouwen-%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#penguin-animation)). Ook komt er te staan hoeveel playlists er geliked zijn. 
+
 ```ejs 
 <% if (favs.length===0) { %>
           <div class="favs-view">
@@ -159,8 +161,6 @@ in de html word deze form gebruikt:
                       <button class="fav-next-btn" aria-label="next"><img src="/assets/light/arorw-right-light.svg" alt="arrow image"></button>
                 </div>
                 <% } %>
-
-
 ```
 
 
