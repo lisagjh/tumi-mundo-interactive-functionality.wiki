@@ -90,6 +90,9 @@ app.post("/playlist/:slug/like", function (request, response) {
 });
 ```
 
+
+### form voor playlist liken
+
 in de html word deze form gebruikt:
 
 ```ejs 
@@ -101,4 +104,64 @@ in de html word deze form gebruikt:
     </button>
 </form>
 ```
+
+
+### section met favoriete playlists
+
+```ejs 
+<% if (favs.length===0) { %>
+          <div class="favs-view">
+            <div class="favs-bg"></div>
+            <p>nothing here yet..</p>
+          </div>
+
+          <% } else { %>
+            <div class="fav-playlists">
+              <% favs.forEach(playlist=> { %>
+                <article class="fav-playlist">
+                  <% if (playlist.image) { %><img src="https://fdnd-agency.directus.app/assets/<%= playlist.image %>"
+                      alt="playlist cover image">
+                    <% } %>
+                      <h3>
+                        <%= playlist.title %>
+                      </h3>
+
+                      <p>
+                        <%= playlist.description %>
+                      </p>
+
+                      <div class="playlist-story-length">
+                        <% if (playlist.stories.length===0) { %>
+                          <p>This playlist has no stories.</p>
+                          <% } else if (playlist.stories.length===1) { %>
+                            <p>
+                              <%= playlist.stories.length %> story
+                            </p>
+                            <% } else { %>
+                              <p>
+                                <%= playlist.stories.length %> stories
+                              </p>
+                              <% } %>
+                      </div>
+                </article>
+                <% }); %>
+            </div>
+            <% } %>
+
+              <% if (favs.length>2) { %>
+                <div class="carousel-btn">
+                  <button class="fav-prev-btn" aria-label="previous"><img src="/assets/light/arrow-left-light.svg" alt="arrow image"></button>
+                  <% favs.forEach(playlist=> { %>
+                    <a href="<%= playlist.id %>">
+                      <%= playlist.id %>
+                    </a>
+                    <% }) %>
+                      <button class="fav-next-btn" aria-label="next"><img src="/assets/light/arorw-right-light.svg" alt="arrow image"></button>
+                </div>
+                <% } %>
+
+
+```
+
+
 
