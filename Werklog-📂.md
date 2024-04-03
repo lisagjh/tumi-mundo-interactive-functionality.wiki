@@ -58,7 +58,7 @@ Ik heb eerst het idee in figma uitgewerkt. Nu bouwen! lets go :)
 
 ## 3 april - eindsprintje!
 
-Vandaag veel gedaan. Eindelijk de POST route kunnen fixen! jeej. Dit is de code in de server.js die gebruikt word;
+Vandaag veel gedaan. Eindelijk de POST route kunnen fixen! jeej. Met hulp van de voorbeelden van Krijn (spr7) en chatgpt heb ik het eindelijk werkend gekregen. Dit is de code die in de server.js die gebruikt word;
 
 ```js
 // POST route for liking a playlist
