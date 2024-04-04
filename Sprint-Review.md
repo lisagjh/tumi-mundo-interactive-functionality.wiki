@@ -7,3 +7,8 @@ Feedback voor mij:
 * ik vroeg wat ze er van vonden om de favoriete playlists bovenaan te zetten, gezien als je eenmaal favorieten hebt je die vaak ook eerder wilt gebruiken. Dit was een prima idee. Dus dit wil ik volgende sprint toepassen.
 * voeg de buttons terug toe bij de playlists en stories (play button, download, add to) en de speeltijd of hoeveelheid stories bij de playlists
 
+
+Algemeen:
+* home page toevoegen met progress
+* probeer andere dingen met de layout 
+
