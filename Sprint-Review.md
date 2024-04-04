@@ -10,5 +10,6 @@ Feedback voor mij:
 
 Algemeen:
 * home page toevoegen met progress
+  * misschien home page met suggested playlists en stories?
 * probeer andere dingen met de layout 
 
